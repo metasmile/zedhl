@@ -1,0 +1,55 @@
+contact files: 19
+language/src/buffer.rs
+	HighlightStyle <- style.rs
+language/src/buffer_tests.rs
+	HighlightStyle <- style.rs
+language/src/outline.rs
+	HighlightStyle <- style.rs
+language_model/src/request.rs
+	ObjectFit <- style.rs
+	size <- assets.rs
+project/src/lsp_command/signature_help.rs
+	FontWeight <- text_system.rs
+	HighlightStyle <- style.rs
+project/tests/integration/signature_help.rs
+	FontWeight <- text_system.rs
+	HighlightStyle <- style.rs
+prompt_store/src/prompts.rs
+	AssetSource <- assets.rs
+settings/src/content_into_gpui.rs
+	FontFeatures <- text_system/font_features.rs
+	FontStyle <- text_system.rs
+	FontWeight <- text_system.rs
+settings/src/keymap_file.rs
+	KeyBinding <- keymap/binding.rs
+	KeyBindingContextPredicate <- keymap/context.rs
+	KeyBindingMetaIndex <- keymap/binding.rs
+settings_content/src/theme.rs
+	FontFeatures <- text_system/font_features.rs
+syntax_theme/src/syntax_theme.rs
+	FontStyle <- text_system.rs
+	FontWeight <- text_system.rs
+	HighlightStyle <- style.rs
+terminal/src/terminal_settings.rs
+	FontFallbacks <- text_system/font_fallbacks.rs
+	FontFeatures <- text_system/font_features.rs
+	FontWeight <- text_system.rs
+theme/src/fallback_themes.rs
+	FontStyle <- text_system.rs
+	FontWeight <- text_system.rs
+	HighlightStyle <- style.rs
+theme/src/registry.rs
+	AssetSource <- assets.rs
+theme/src/theme.rs
+	AssetSource <- assets.rs
+theme/src/theme_settings_provider.rs
+	Font <- text_system.rs
+theme_settings/src/schema.rs
+	HighlightStyle <- style.rs
+theme_settings/src/settings.rs
+	Font <- text_system.rs
+	FontFallbacks <- text_system/font_fallbacks.rs
+	FontStyle <- text_system.rs
+theme_settings/src/theme_settings.rs
+	Font <- text_system.rs
+	HighlightStyle <- style.rs

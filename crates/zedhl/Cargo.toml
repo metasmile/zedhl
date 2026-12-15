@@ -1,0 +1,59 @@
+[package]
+name = "zedhl"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+publish = false
+
+[[bin]]
+name = "zedhl"
+path = "src/main.rs"
+
+[dependencies]
+agent.workspace = true
+acp_thread.workspace = true
+agent_servers.workspace = true
+agent_settings.workspace = true
+external_websocket_sync.workspace = true
+project.workspace = true
+fs.workspace = true
+gpui.workspace = true
+language_model.workspace = true
+language_models.workspace = true
+prompt_store.workspace = true
+settings.workspace = true
+release_channel.workspace = true
+feature_flags.workspace = true
+futures.workspace = true
+http_client = { workspace = true, features = ["github-download"] }
+zlog.workspace = true
+zed_env_vars.workspace = true
+client.workspace = true
+db.workspace = true
+paths.workspace = true
+theme.workspace = true
+util.workspace = true
+anyhow.workspace = true
+log.workspace = true
+serde_json.workspace = true
+collections.workspace = true
+parking_lot.workspace = true
+language.workspace = true
+lsp.workspace = true
+node_runtime.workspace = true
+reqwest_client.workspace = true
+zlog_settings.workspace = true
+semver = "1"
+tokio.workspace = true
+watch.workspace = true
+async-trait.workspace = true
+grammars.workspace = true
+regex.workspace = true
+smol.workspace = true
+tree-sitter-rust.workspace = true
+
+[dev-dependencies]
+fs = { workspace = true, features = ["test-support"] }
+gpui = { workspace = true, features = ["test-support"] }
+project = { workspace = true, features = ["test-support"] }
+settings = { workspace = true, features = ["test-support"] }
