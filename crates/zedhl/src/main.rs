@@ -227,7 +227,7 @@ fn run_headless(cx: &mut App) -> Result<()> {
         }
     );
 
-    release_channel::init(semver::Version::new(0, 1, 0), cx);
+    release_channel::init(semver::Version::new(1, 0, 0), cx);
     settings::init(cx);
     zlog_settings::init(cx);
     feature_flags::FeatureFlagStore::init(cx);
